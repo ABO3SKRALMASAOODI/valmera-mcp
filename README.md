@@ -1,6 +1,8 @@
 # Valmera MCP server — the video editing MCP server for real footage
 
 [![Featured on TrustedMCP](https://trustedmcp.io/badge/s/ljx3k5z8vx50peqclcdk.svg)](https://trustedmcp.io/l/ljx3k5z8vx50peqclcdk)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-abo3skralmasaoodi-valmera-mcp-fb2cab9b/badge.svg)](https://www.tensorblock.co/mcp/servers/github-abo3skralmasaoodi-valmera-mcp-fb2cab9b)
+
 
 **The world's most advanced AI video editor. [Start editing](https://valmera.io/chatgpt-video-editor?utm_source=valmera_mcp_docs&utm_medium=repository&utm_campaign=mcp_chatgpt_workflow#first-brief).**
 Join thousands of creators. Bring your footage, describe the result, and refine the edit through conversation.
